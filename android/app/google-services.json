@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "812469041136",
+    "project_id": "salmajat-2c0e3",
+    "storage_bucket": "salmajat-2c0e3.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:812469041136:android:7fecf2a13d285c1d734f35",
+        "android_client_info": {
+          "package_name": "com.example.salmajat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "812469041136-4t25ba443b13ob17ag1srjm9ge0nnplp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRsdfS3DTkc3KOv9LsOTxCS9bpxLfarwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "812469041136-4t25ba443b13ob17ag1srjm9ge0nnplp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "812469041136-ko95r75hjutkqrl952ictbp2ephbst3q.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.salmajat"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
